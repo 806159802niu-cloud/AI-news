@@ -1,0 +1,33 @@
+{
+  "_comment": "每日采集源。加一档节目就加一条：feed 用播客的 RSS 地址，form 取 播客/视频/文章（决定看板归到音频/视频/文章）。",
+  "sources": [
+    {
+      "id": "sv101",
+      "name": "硅谷101",
+      "feed": "https://feeds.fireside.fm/sv101/rss",
+      "form": "播客",
+      "enabled": true
+    },
+    {
+      "id": "nopriors",
+      "name": "No Priors",
+      "feed": "https://feeds.megaphone.fm/nopriors",
+      "form": "播客",
+      "enabled": true
+    },
+    {
+      "id": "latetalk",
+      "name": "晚点聊 LateTalk",
+      "feed": "https://feeds.fireside.fm/latetalk/rss",
+      "form": "播客",
+      "enabled": true
+    },
+    {
+      "id": "cogrev",
+      "name": "The Cognitive Revolution",
+      "feed": "https://feeds.megaphone.fm/RINTP3108857801",
+      "form": "播客",
+      "enabled": true
+    }
+  ]
+}
